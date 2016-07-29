@@ -2,6 +2,8 @@ Welcome to the tinker wiki!
 
 Yoohoo!
 
-[Self](Home)
+[[Self|Home]]
 
 [Someone else](Not-Home)
+
+[[Test|hi-ho]]
